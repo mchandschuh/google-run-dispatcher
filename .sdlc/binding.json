@@ -1,0 +1,19 @@
+{
+  "schema": "https://schemas.handschuh.dev/sdlc/binding/v1",
+  "repositoryId": "2e14b6d606162b91d5569e43ea1a6b7a",
+  "sdlc": {
+    "version": "0.22.0",
+    "hash": "04ed48b88fb07f64484c5723fa54ddf5ee77bbdfa4507b534b451c11ed30838b",
+    "id": "0.22.0-04ed48b88fb0",
+    "source": {
+      "name": "sdlc",
+      "url": "git@github.com:mchandschuh/sdlc.git",
+      "commit": "99fd1c2f5a880f0752640d7170403b1e5f1a0d12",
+      "tree": "534b1596e6c44a0dace3d3ea610ccbb598754841",
+      "tag": "0.22.0"
+    },
+    "archives": [],
+    "lockfileSha256": "5fbf91a93b2360a2216c332d2c3a83bcce4ce300fd8a88ada94541325dc6d59e",
+    "node": ">=22"
+  }
+}
